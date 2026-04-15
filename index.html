@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite ROBOTICA - Tecnología de Vanguardia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Elite ROBOTICA</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#registro">Registro</a></li>
+                    <li><a href="#nosotros">Sobre Nosotros</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+<div class="search-container">
+    <input type="text" id="busqueda-input" placeholder="Buscar tecnología...">
+    <button id="btn-buscar">
+        <span class="lupa-icon">🔍</span>
+    </button>
+</div>
+
+
+<button onclick="toggleCarrito()">🛒 Ver carrito </button>
+
+
+<hr>
+
+<h2>Carrito 🛒</h2>
+<ul id="listaCarrito"></ul>
+<p>Total: $<span id="total">0</span></p>
+
+
+<div class="logo-container">
+  <img src="logo.jpeg" alt="Elite Robótica Logo" class="responsive-logo" >
+</div>
+  
+
+    <section id="hero">
+        <div class="container">
+            <h2>Descubre la tecnología que redefine tu mundo</h2>
+            <p>Estamos aqui para cambiar tu dia a dia </p>
+        </div>
+    </section>
+
+    <section id="productos">
+        <div class="container">
+            <h2>Nuestros Productos</h2>
+            <div class="product-grid">
+                
+                <div class="product-item">
+                    <img src="fon.jpg" alt="Smartphone Premium 1">
+                    <h3>Smartphone Premium</h3>
+                    <p>Experimenta la máxima innovación.</p>
+                    <p>15,000</p>
+                     <button onclick="agregarAlCarrito('Producto 1', 15000)">Agregar</button>
+                </div>
+                <div class="product-item">
+                    <img src="Apple-MacBook.jpg" alt="Laptop Ultradelgada 2">
+                    <h3>Laptop Ultradelgada</h3>
+                    <p>Potencia y portabilidad sin límites.</p>
+                    <p>60,000</p>
+                    <button onclick="agregarAlCarrito('Producto 2', 60000)">Agregar</button>
+                </div>
+                <div class="product-item">
+                    <img src="IMG-14858606.webp" alt="Auriculares Inalámbricos 3">
+                    <h3>Auriculares Inalámbricos</h3>
+                    <p>Sonido envolvente en negro elegante.</p>
+                    <p>36,000</p>
+                     <button onclick="agregarAlCarrito('Producto 3', 36000)">Agregar</button>
+                </div>
+                 <div class="product-item">
+                    <img src="airpods.webp" alt="airpods 4">
+                    <h3>airpods</h3>
+                    <p>Escucha musica con elegancia.</p>
+                    <p>8,000</p>
+                     <button onclick="agregarAlCarrito('Producto 4', 8000)">Agregar</button>
+                  
+                </div>
+                <div class="product-item">
+                    <img src="play.jpg" alt="Playstation5 5">
+                    <h3>Playstation5</h3>
+                    <p>juega en tu nueva playstation5.</p>
+                    <p>25,000</p>
+                     <button onclick="agregarAlCarrito('Producto 5', 25000)">Agregar</button>
+                </div>
+                <div class="product-item">
+                    <img src="mause.webp" alt="Mouse 6">
+                    <h3>Mouse</h3>
+                    <p>mas comodidad.</p>
+                    <p>800$</p>
+                     <button onclick="agregarAlCarrito('Producto 6', 800)">Agregar</button>
+                </div>
+                <div class="product-item">
+                    <img src="tv.jpg" alt="Television 7">
+                    <h3>Television Smart tv</h3>
+                    <p>mira tus super peliculas aqui .</p>
+                    <p>14,000$</p>
+                    <button onclick="agregarAlCarrito('Producto 7', 14000)">Agregar</button>
+                </div>
+                <div class="product-item">
+                    <img src="images.jpg" alt="Control playstation5 8">
+                    <h3>Control playstation5</h3>
+                    <p>Envuelvete en el mundo gamer.</p>
+                    <p>2,000$</p>
+                    <button onclick="agregarAlCarrito('Producto 8', 200)">Agregar</button>
+                </div>
+                <div class="video-container">
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+        <h3>iphone 16 pro max</h3>
+                    <p>lo mejor en el mercado.</p>
+                    <p>45,985</p>
+                   <button onclick="agregarAlCarrito('Producto 8', 45000)">Agregar</button>
+    </video>
+</div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <section id="registro">
+        <div class="container">
+            <h2>Únete a Elite ROBOTICA</h2>
+            <p>Registra tu cuenta para acceder a ofertas exclusivas y novedades.</p>
+            <form id="registroForm">
+
+                <div class="logo-container">
+  <img src="logo.jpeg" alt="Elite Robótica Logo" class="responsive-logo" >
+</div>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="contrasena">Contraseña:</label>
+                <input type="password" id="contrasena" name="contrasena" required>
+
+                <button type="submit">Registrar</button>
+            </form>
+            <div id="registrosGuardados">
+                <h3>Registros Guardados:</h3>
+                <ul id="listaRegistros">
+                    
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros">
+        <div class="container">
+            <h2>Sobre Nosotros</h2>
+            <p>En Elite Store, nos apasiona la tecnología y la innovación. Seleccionamos cuidadosamente los productos más avanzados para ofrecerte una experiencia de compra maravillosa. Nuestra misión es acercarte al futuro, con los dispositivos mas sofisticados del pais .</p>
+            <p>Creemos en la calidad, el rendimiento y el estilo. Cada producto que ofrecemos está diseñado para superar tus expectativas.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Elite Store. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+<button id="btnArriba" title="Ir arriba">↑</button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
